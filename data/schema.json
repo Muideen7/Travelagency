@@ -4,9 +4,11 @@
     {
       "@type": ["TravelAgency", "LocalBusiness"],
       "name": "S.Sofiyullah Travel & Tours Agency Ltd",
+      "url": "https://muideen7.github.io/Travelagency/",
+      "logo": "https://muideen7.github.io/Travelagency/images/logo.png",
       "telephone": ["+2348037710765", "+2347040657560", "+2348070810724"],
       "email": "ssofiyullahtraveltours99@gmail.com",
-      "image": "images/og-image.jpg",
+      "image": "https://muideen7.github.io/Travelagency/images/og-image.jpg",
       "identifier": "RC 7080238",
       "priceRange": "$$",
       "areaServed": ["Lagos", "Nigeria", "Worldwide"],
@@ -16,6 +18,11 @@
         "addressLocality": "Surulere",
         "addressRegion": "Lagos",
         "addressCountry": "NG"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 6.481519,
+        "longitude": 3.354729
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
