@@ -1,0 +1,111 @@
+<!-- CONTACT SECTION: Form with WhatsApp Redirection + Interactive Map & Addresses -->
+<section id="contact" class="py-20 bg-offwhite border-b border-bordergray" aria-labelledby="ct">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Contact Message Form -->
+        <div class="rv lg:col-span-6 bg-white rounded-3xl p-8 border border-bordergray shadow-sm space-y-6" data-a="left">
+            <div>
+                <h2 id="ct" class="fh text-3xl text-dark">Send Us a Message</h2>
+                <p class="text-xs text-dark/70 mt-1 font-light">
+                    Fill in your inquiry below. Submitting will format and open WhatsApp directly with our team.
+                </p>
+            </div>
+
+            <form id="cf" class="space-y-4.5 text-sm">
+                <div>
+                    <label for="fn" class="block font-medium mb-1.5 text-dark">Full Name</label>
+                    <input id="fn" type="text" required autocomplete="name" placeholder="Enter your full name" class="w-full px-4 py-3.5 rounded-xl bg-offwhite border border-bordergray focus:bg-white text-dark text-base sm:text-sm transition-colors">
+                </div>
+
+                <div>
+                    <label for="fs" class="block font-medium mb-1.5 text-dark">Service Required</label>
+                    <select id="fs" class="w-full px-4 py-3.5 rounded-xl bg-offwhite border border-bordergray focus:bg-white text-dark text-base sm:text-sm transition-colors">
+                        <option value="General Inquiry">General Inquiry</option>
+                        <option value="Umrah Pilgrimage Package">Umrah Pilgrimage Package (Instalment Available)</option>
+                        <option value="Hajj Pilgrimage Package">Hajj Pilgrimage Package</option>
+                        <option value="Worldwide Flight Ticketing">Worldwide Flight Ticketing &amp; Reservations</option>
+                        <option value="Visa Assistance & Document Advisory">Visa Assistance &amp; Document Advisory</option>
+                        <option value="Custom Clearing">Custom Clearing</option>
+                        <option value="Automobile and Car Sales">Automobile and Car Sales</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="fm" class="block font-medium mb-1.5 text-dark">Message / Inquiry Details</label>
+                    <textarea id="fm" rows="4" required placeholder="Provide details like travel dates, destination, or container/vehicle information..." class="w-full px-4 py-3.5 rounded-xl bg-offwhite border border-bordergray focus:bg-white text-dark text-base sm:text-sm transition-colors"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 rounded-xl bg-dark hover:bg-neutral-800 text-white font-bold text-sm uppercase tracking-wider transition-all flex items-center justify-center gap-2.5 shadow-md active:scale-98 cursor-pointer">
+                    <i class="fa-brands fa-whatsapp text-lg text-green-400"></i>
+                    <span>Send on WhatsApp</span>
+                </button>
+            </form>
+        </div>
+
+        <!-- Google Maps & Office Addresses -->
+        <div class="rv lg:col-span-6 space-y-6" data-a="right">
+            <div class="rounded-3xl border border-bordergray overflow-hidden h-[320px] shadow-sm bg-neutral-100">
+                <iframe title="S.Sofiyullah Travel &amp; Tours office, Ojuelegba, Surulere, Lagos" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.3168735235887!2d3.3547287758362624!3d6.481519093510255!2m3!1f0!0f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8c66e927376f%3A0xb35a09e02c6fa5e!2sOjuelegba%20Rd%2C%20Surulere%2C%20Lagos!5e0!3m2!1sen!2sng!4v1700000000000!5m2!1sen!2sng" class="w-full h-full border-0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <address class="not-italic grid sm:grid-cols-2 gap-4 text-xs">
+                <div class="bg-white rounded-2xl p-5 border border-bordergray space-y-2 shadow-sm">
+                    <div class="flex items-center gap-2.5 font-semibold text-dark text-sm">
+                        <img src="images/logo.png" alt="S.Sofiyullah Logo" class="w-6 h-6 object-contain flex-shrink-0">
+                        <span>Travel &amp; Tour Head Office</span>
+                    </div>
+                    <p class="text-dark/70 font-light leading-relaxed">
+                        12 Itire Road, off Ishaga Road,<br>
+                        Opp. First Bank Ojuelegba,<br>
+                        Surulere, Lagos, Nigeria
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border border-bordergray space-y-2 shadow-sm">
+                    <div class="flex items-center gap-2.5 font-semibold text-dark text-sm">
+                        <div class="w-6 h-6 rounded-lg bg-offwhite border border-bordergray flex items-center justify-center flex-shrink-0 text-dark">
+                            <i class="fa-solid fa-ship text-xs"></i>
+                        </div>
+                        <span>Custom Clearing Office</span>
+                    </div>
+                    <p class="text-dark/70 font-light leading-relaxed">
+                        24 Burma Road,<br>
+                        Apapa Port Terminal Axis,<br>
+                        Apapa, Lagos, Nigeria
+                    </p>
+                </div>
+            </address>
+
+            <div class="bg-white rounded-2xl p-5 border border-bordergray flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 shadow-sm text-xs">
+                <div class="space-y-1.5">
+                    <span class="text-dark/60 block text-[11px]">Direct Support Desk</span>
+                    <div>
+                        <a href="https://wa.me/2348037710765" target="_blank" rel="noopener" class="font-bold text-dark text-sm hover:underline inline-flex items-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-green-600 text-sm"></i>
+                            <span>+234 803 771 0765</span>
+                            <span class="text-[10px] text-dark/60 font-normal">(Main WhatsApp)</span>
+                        </a>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-dark/80 text-xs font-medium">
+                        <span class="text-dark/50 text-[11px]">Call Lines:</span>
+                        <a href="tel:+2347040657560" class="hover:underline hover:text-dark flex items-center gap-1">
+                            <i class="fa-solid fa-phone text-[10px] text-dark/50"></i>
+                            <span>+234 704 065 7560</span>
+                        </a>
+                        <span class="text-dark/30 hidden sm:inline">&bull;</span>
+                        <a href="tel:+2348070810724" class="hover:underline hover:text-dark flex items-center gap-1">
+                            <i class="fa-solid fa-phone text-[10px] text-dark/50"></i>
+                            <span>+234 807 081 0724</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="pt-3 sm:pt-0 border-t sm:border-t-0 sm:border-l border-bordergray sm:pl-5 w-full sm:w-auto">
+                    <span class="text-dark/60 block text-[11px]">Official Email</span>
+                    <a href="mailto:ssofiyullahtraveltours99@gmail.com" class="font-medium text-dark hover:underline break-all">ssofiyullahtraveltours99@gmail.com</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+

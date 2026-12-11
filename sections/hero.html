@@ -1,0 +1,82 @@
+<!-- HERO SECTION: 4 Background Slides with Manual Switch Controls, Centered Layout, & Category Strip -->
+<section id="home" class="hero-bg min-h-[100vh] sm:min-h-[108vh] flex items-center justify-center pt-24 pb-44 sm:pb-48 px-4 sm:px-6 lg:px-8 text-white relative overflow-hidden">
+    <!-- 4 Offline Background Slides -->
+    <div class="slide on" style="background-image:url('images/hero-port.jpg')" role="img" aria-label="Port shipping logistics and vehicle clearance"></div>
+    <div class="slide" style="background-image:url('images/hero-makkah.jpg')" role="img" aria-label="Holy Makkah Kaaba and Haram Pilgrimage"></div>
+    <div class="slide" style="background-image:url('images/hero-madinah.jpg')" role="img" aria-label="Masjid an-Nabawi in Madinah"></div>
+    <div class="slide" style="background-image:url('images/hero-port-aerial.jpg')" role="img" aria-label="Aerial view of maritime cargo port and container vessels"></div>
+
+    <!-- Centered Hero Content Block (Matching Reference Image Hierarchy) -->
+    <div class="max-w-4xl mx-auto w-full relative z-10 text-center space-y-6">
+        <!-- Eyebrow Subheading -->
+        <p class="hl text-xl sm:text-2xl md:text-3xl font-medium text-white/95 tracking-normal drop-shadow" style="--d:.1s">
+            Your Journey &amp; Shipments Deserve
+        </p>
+
+        <!-- Main Title -->
+        <h1 class="hl text-4xl sm:text-6xl md:text-7xl font-bold text-white tracking-tight leading-[1.1] drop-shadow-md" style="--d:.25s">
+            Seamless Travel &amp; Port Logistics
+        </h1>
+
+        <!-- Centered Descriptive Subtext -->
+        <p class="hl text-sm sm:text-base md:text-lg text-white/90 max-w-2xl mx-auto font-normal leading-relaxed drop-shadow" style="--d:.4s">
+            Let our accredited Lagos agency handle your worldwide flight ticketing, flexible Hajj &amp; Umrah instalment plans, licensed custom clearing for cargo, and verified automobile and car sales.
+        </p>
+
+        <!-- Centered CTA Buttons (Vibrant Green "View Our Services" + WhatsApp) -->
+        <div class="hl flex flex-wrap items-center justify-center gap-4 pt-3" style="--d:.55s">
+            <a href="#services" class="px-8 sm:px-10 py-3.5 sm:py-4 rounded-lg bg-[#16a34a] hover:bg-[#15803d] text-white font-bold text-xs sm:text-sm uppercase tracking-wider transition-all shadow-xl hover:shadow-2xl hover:scale-[1.02] flex items-center justify-center gap-2.5">
+                <span>View Our Services</span>
+                <i class="fa-solid fa-arrow-down text-xs"></i>
+            </a>
+            <a data-wa="Hello, I am interested in your services. Please send me a quote." href="https://wa.me/2348037710765" target="_blank" rel="noopener" class="px-7 sm:px-8 py-3.5 sm:py-4 rounded-lg bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider transition-all backdrop-blur-sm flex items-center justify-center gap-2">
+                <span>Chat on WhatsApp</span>
+                <i class="fa-brands fa-whatsapp text-green-400 text-sm"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Manual Image Carousel Switch Controls (Arrows on Right Edge) - Hidden on Mobile, Shown on Desktop -->
+    <div class="hidden md:flex flex-col gap-2 absolute right-4 sm:right-6 top-1/2 -translate-y-1/2 z-30" aria-label="Manual hero image controls">
+        <button id="heroNext" type="button" class="w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-[#16a34a] hover:bg-[#15803d] active:scale-90 text-white flex items-center justify-center shadow-2xl transition-all cursor-pointer border border-white/20" title="Next hero image" aria-label="Next hero image">
+            <i class="fa-solid fa-chevron-right text-sm"></i>
+        </button>
+        <button id="heroPrev" type="button" class="w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-[#16a34a] hover:bg-[#15803d] active:scale-90 text-white flex items-center justify-center shadow-2xl transition-all cursor-pointer border border-white/20" title="Previous hero image" aria-label="Previous hero image">
+            <i class="fa-solid fa-chevron-left text-sm"></i>
+        </button>
+    </div>
+
+    <!-- Bottom Categories Bar & 4 Slide Dots (Generous Bottom Spacing from Next Section) -->
+    <div class="absolute bottom-8 sm:bottom-10 left-0 right-0 z-20 flex flex-col items-center gap-3.5 px-4 w-full">
+        <!-- Quick Category Strip -->
+        <div class="flex flex-wrap justify-center items-center gap-x-3.5 sm:gap-x-7 gap-y-2 px-4 sm:px-7 py-2.5 rounded-2xl sm:rounded-full bg-black/60 backdrop-blur-md border border-white/20 text-[11px] sm:text-xs text-white/95 shadow-xl max-w-full">
+            <a href="#services" class="flex items-center gap-1.5 sm:gap-2 hover:text-green-400 transition-colors pb-0.5 border-b-2 border-green-500 font-medium whitespace-nowrap">
+                <span>Flights &amp; Visas</span>
+                <i class="fa-solid fa-plane-departure text-[10px] sm:text-xs"></i>
+            </a>
+            <span class="text-white/30 hidden sm:inline">|</span>
+            <a href="#services" class="flex items-center gap-1.5 sm:gap-2 hover:text-green-400 transition-colors pb-0.5 border-b-2 border-transparent hover:border-green-400 font-medium whitespace-nowrap">
+                <span>Hajj &amp; Umrah</span>
+                <i class="fa-solid fa-kaaba text-[10px] sm:text-xs"></i>
+            </a>
+            <span class="text-white/30 hidden sm:inline">|</span>
+            <a href="#services" class="flex items-center gap-1.5 sm:gap-2 hover:text-green-400 transition-colors pb-0.5 border-b-2 border-transparent hover:border-green-400 font-medium whitespace-nowrap">
+                <span>Custom Clearing</span>
+                <i class="fa-solid fa-ship text-[10px] sm:text-xs"></i>
+            </a>
+            <span class="text-white/30 hidden sm:inline">|</span>
+            <a href="#services" class="flex items-center gap-1.5 sm:gap-2 hover:text-green-400 transition-colors pb-0.5 border-b-2 border-transparent hover:border-green-400 font-medium whitespace-nowrap">
+                <span>Automobile &amp; Car Sales</span>
+                <i class="fa-solid fa-car text-[10px] sm:text-xs"></i>
+            </a>
+        </div>
+
+        <!-- 4 Slide Indicators -->
+        <div class="flex justify-center gap-2" role="tablist" aria-label="Hero background images">
+            <button class="dot on" aria-label="Show slide 1"></button>
+            <button class="dot" aria-label="Show slide 2"></button>
+            <button class="dot" aria-label="Show slide 3"></button>
+            <button class="dot" aria-label="Show slide 4"></button>
+        </div>
+    </div>
+</section>

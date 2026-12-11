@@ -1,0 +1,115 @@
+<!-- STICKY HEADER NAVIGATION -->
+<header class="sticky top-0 z-40 bg-offwhite/95 backdrop-blur-md border-b border-bordergray transition-all w-full">
+    <nav aria-label="Main Navigation" class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+        <!-- Brand Logo (Pinned to left edge) -->
+        <a href="#home" class="flex items-center gap-2.5 sm:gap-3 flex-shrink-0" aria-label="S.Sofiyullah Travel & Tours home">
+            <img src="images/logo.png" alt="S.Sofiyullah Travel &amp; Tours Logo" width="44" height="38" class="h-9 sm:h-11 w-auto object-contain hover:scale-105 transition-transform">
+            <div class="flex flex-col">
+                <span class="fh font-bold text-base sm:text-xl leading-none tracking-tight">S.Sofiyullah</span>
+                <span class="text-[9px] sm:text-[10px] tracking-wider uppercase text-dark/60 font-medium mt-0.5 sm:mt-1 truncate max-w-[150px] xs:max-w-none">Travel &amp; Tours Agency Ltd</span>
+            </div>
+        </a>
+
+        <!-- Desktop Nav Links (Evenly spaced spanning towards edges) -->
+        <div class="hidden md:flex flex-1 items-center justify-evenly text-sm font-medium text-dark/70 px-4 lg:px-8">
+            <a class="nl py-1 hover:text-dark transition-colors" href="#home">Home</a>
+            <a class="nl py-1 hover:text-dark transition-colors" href="#services">Services</a>
+            <a class="nl py-1 hover:text-dark transition-colors" href="#process">How It Works</a>
+            <a class="nl py-1 hover:text-dark transition-colors" href="#about">Why Us</a>
+            <a class="nl py-1 hover:text-dark transition-colors" href="#faq">FAQ</a>
+            <a class="nl py-1 hover:text-dark transition-colors" href="#contact">Contact</a>
+        </div>
+
+        <!-- Header Action Button (Pinned to right edge) -->
+        <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+            <a data-wa="Hello, I would like to make an inquiry." href="https://wa.me/2348037710765" target="_blank" rel="noopener" class="hidden sm:inline-flex px-5 py-2.5 rounded-full bg-dark text-white text-xs font-semibold hover:bg-neutral-800 transition-colors items-center gap-2 shadow-sm">
+                <i class="fa-brands fa-whatsapp text-sm text-green-400"></i>
+                <span>Chat on WhatsApp</span>
+            </a>
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mb" type="button" class="md:hidden w-11 h-11 rounded-xl border border-bordergray bg-white text-dark shadow-xs hover:bg-neutral-100 active:scale-95 transition-all flex items-center justify-center cursor-pointer" aria-label="Open mobile navigation menu" aria-expanded="false" aria-controls="mm-drawer">
+                <i class="fa-solid fa-bars text-xl" id="mi"></i>
+            </button>
+        </div>
+    </nav>
+</header>
+
+<!-- Mobile Navigation Backdrop Overlay -->
+<div id="mm-backdrop" class="mobile-nav-backdrop md:hidden" aria-hidden="true"></div>
+
+<!-- Mobile Navigation Slide-Over Drawer -->
+<aside id="mm-drawer" class="mobile-nav-drawer md:hidden" aria-label="Mobile Navigation Drawer" aria-hidden="true" role="dialog">
+    <!-- Drawer Top Header -->
+    <div class="p-5 border-b border-bordergray flex items-center justify-between bg-offwhite/50">
+        <a href="#home" class="flex items-center gap-2.5 ml" aria-label="S.Sofiyullah Home">
+            <img src="images/logo.png" alt="S.Sofiyullah Logo" class="h-8 w-auto object-contain">
+            <div class="flex flex-col">
+                <span class="fh font-bold text-base leading-none">S.Sofiyullah</span>
+                <span class="text-[9px] uppercase tracking-wider text-dark/60 font-medium mt-0.5">Travel &amp; Tours</span>
+            </div>
+        </a>
+        <button id="mm-close" type="button" class="w-10 h-10 rounded-xl border border-bordergray bg-white text-dark flex items-center justify-center hover:bg-neutral-100 active:scale-90 transition-all cursor-pointer shadow-xs" aria-label="Close navigation menu">
+            <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+    </div>
+
+    <!-- Drawer Navigation Links -->
+    <div class="p-5 space-y-1.5 flex-1 overflow-y-auto">
+        <a href="#home" class="mobile-nav-item ml flex items-center gap-3.5 px-4 py-3.5 rounded-xl hover:bg-offwhite text-dark/90 hover:text-dark text-base font-medium transition-colors">
+            <i class="fa-solid fa-house text-dark/40 w-5 text-center"></i>
+            <span>Home</span>
+        </a>
+        <a href="#services" class="mobile-nav-item ml flex items-center gap-3.5 px-4 py-3.5 rounded-xl hover:bg-offwhite text-dark/90 hover:text-dark text-base font-medium transition-colors">
+            <i class="fa-solid fa-briefcase text-dark/40 w-5 text-center"></i>
+            <span>Our Services</span>
+        </a>
+        <a href="#process" class="mobile-nav-item ml flex items-center gap-3.5 px-4 py-3.5 rounded-xl hover:bg-offwhite text-dark/90 hover:text-dark text-base font-medium transition-colors">
+            <i class="fa-solid fa-list-check text-dark/40 w-5 text-center"></i>
+            <span>How It Works</span>
+        </a>
+        <a href="#about" class="mobile-nav-item ml flex items-center gap-3.5 px-4 py-3.5 rounded-xl hover:bg-offwhite text-dark/90 hover:text-dark text-base font-medium transition-colors">
+            <i class="fa-solid fa-shield-halved text-dark/40 w-5 text-center"></i>
+            <span>Why Choose Us</span>
+        </a>
+        <a href="#faq" class="mobile-nav-item ml flex items-center gap-3.5 px-4 py-3.5 rounded-xl hover:bg-offwhite text-dark/90 hover:text-dark text-base font-medium transition-colors">
+            <i class="fa-solid fa-circle-question text-dark/40 w-5 text-center"></i>
+            <span>Frequently Asked</span>
+        </a>
+        <a href="#contact" class="mobile-nav-item ml flex items-center gap-3.5 px-4 py-3.5 rounded-xl hover:bg-offwhite text-dark/90 hover:text-dark text-base font-medium transition-colors">
+            <i class="fa-solid fa-map-location-dot text-dark/40 w-5 text-center"></i>
+            <span>Contact &amp; Offices</span>
+        </a>
+
+        <!-- Fast Contact Card -->
+        <div class="mt-6 pt-5 border-t border-bordergray space-y-2.5 text-xs text-dark/70">
+            <p class="font-semibold text-dark text-xs uppercase tracking-wider">Fast Support Desk</p>
+            <p class="flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp text-green-600 text-sm"></i>
+                <a href="https://wa.me/2348037710765" target="_blank" rel="noopener" class="hover:text-dark font-medium">+234 803 771 0765 <span class="text-[10px] text-dark/60">(Main WhatsApp)</span></a>
+            </p>
+            <p class="flex items-center gap-2">
+                <i class="fa-solid fa-phone text-dark/50"></i>
+                <a href="tel:+2347040657560" class="hover:text-dark font-medium">+234 704 065 7560</a>
+            </p>
+            <p class="flex items-center gap-2">
+                <i class="fa-solid fa-phone text-dark/50"></i>
+                <a href="tel:+2348070810724" class="hover:text-dark font-medium">+234 807 081 0724</a>
+            </p>
+            <p class="flex items-center gap-2 pt-1 text-[11px]">
+                <i class="fa-solid fa-location-dot text-dark/50"></i>
+                <span>Ojuelegba, Surulere, Lagos</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- Drawer Footer Actions -->
+    <div class="p-5 border-t border-bordergray bg-offwhite/50 space-y-3">
+        <a data-wa="Hello, I would like to chat with S.Sofiyullah Travel & Tours." href="https://wa.me/2348037710765" target="_blank" rel="noopener" class="w-full py-4 rounded-xl bg-[#16a34a] hover:bg-[#15803d] active:scale-98 text-white font-bold text-sm tracking-wide shadow-md transition-all flex items-center justify-center gap-2.5">
+            <i class="fa-brands fa-whatsapp text-lg text-white"></i>
+            <span>Chat on WhatsApp</span>
+        </a>
+        <p class="text-[10px] text-center text-dark/50 font-light">
+            RC 7080238 &bull; IATA &amp; NANTA Accredited
+        </p>
+    </div>
+</aside>

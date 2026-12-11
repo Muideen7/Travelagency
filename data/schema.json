@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["TravelAgency", "LocalBusiness"],
+      "name": "S.Sofiyullah Travel & Tours Agency Ltd",
+      "telephone": ["+2348037710765", "+2347040657560", "+2348070810724"],
+      "email": "ssofiyullahtraveltours99@gmail.com",
+      "image": "images/og-image.jpg",
+      "identifier": "RC 7080238",
+      "priceRange": "$$",
+      "areaServed": ["Lagos", "Nigeria", "Worldwide"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "12 Itire Road, off Ishaga Road, Opp. First Bank Ojuelegba",
+        "addressLocality": "Surulere",
+        "addressRegion": "Lagos",
+        "addressCountry": "NG"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hajj & Umrah packages with instalment plans"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Worldwide flight ticketing and visa assistance"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Clearing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Automobile and Car Sales"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you offer Hajj and Umrah instalment plans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We offer flexible monthly instalment payment plans for both Hajj and Umrah pilgrims. Message us on WhatsApp (+2348037710765) for package details and payment schedules."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help with visas and flight tickets to any country?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We issue tickets worldwide as an IATA and NANTA accredited travel agency and provide comprehensive visa advisory. Tell us your destination and dates for a direct quote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What documents are needed to clear a car or container at Apapa Port?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typically the Original Bill of Lading, Form M, Commercial Invoice, Packing List, and CCVO. Our on-site clearing team guides you through the exact requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where are your offices located?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Head Office: 12 Itire Road, off Ishaga Road, Opp. First Bank Ojuelegba, Surulere, Lagos. Port Office: 24 Burma Road, Apapa, Lagos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly do you respond to inquiries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We reply promptly on WhatsApp at +2348037710765 during business hours with quotes and immediate booking support."
+          }
+        }
+      ]
+    }
+  ]
+}
+

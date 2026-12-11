@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-NG" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel &amp; Tours | S.Sofiyullah Agency Ltd</title>
+
+    <!-- Browser Tab Favicon / Logo -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="shortcut icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <meta name="description" content="IATA &amp; NANTA accredited travel agency in Surulere, Lagos. Flight tickets, visa assistance, Hajj &amp; Umrah instalment packages, custom clearing, and automobile and car sales. Chat on WhatsApp: +2348037710765.">
+    <meta name="keywords" content="travel agency in Lagos, flight tickets Nigeria, Hajj and Umrah packages Lagos, Umrah installment plan, visa assistance Nigeria, custom clearing, clearing agent Lagos, car sales Lagos, automobile import Nigeria, Surulere travel agency">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="geo.region" content="NG-LA">
+    <meta name="geo.placename" content="Surulere, Lagos">
+    <meta name="theme-color" content="#111111">
+
+    <!-- OpenGraph Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_NG">
+    <meta property="og:title" content="S.Sofiyullah Travel &amp; Tours | Flights, Hajj &amp; Umrah, Custom Clearing">
+    <meta property="og:description" content="Worldwide flight tickets, visas, Hajj &amp; Umrah instalment plans, custom clearing, and automobile and car sales.">
+    <meta property="og:image" content="images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="S.Sofiyullah Travel &amp; Tours Agency Ltd.">
+    <meta name="twitter:description" content="Worldwide flight tickets, visas, Hajj &amp; Umrah instalment plans, custom clearing, and automobile and car sales.">
+    <meta name="twitter:image" content="images/og-image.jpg">
+
+    <!-- Structured Data (Schema.org JSON-LD loaded dynamically from data/schema.json) -->
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#111111',
+                        darkcard: '#1A1A1A',
+                        offwhite: '#F7F7F5',
+                        bordergray: '#E5E5E0',
+                        wa: '#111111'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- External Custom Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-offwhite text-dark font-sans selection:bg-dark selection:text-white">
+
+    <!-- Reading Progress Bar -->
+    <div id="bar" aria-hidden="true"></div>
+
+    <!-- 1. Header & Navigation Section -->
+    <div data-include="sections/header.html"></div>
+
+    <main id="main-content">
+        <!-- 2. Hero Section -->
+        <div data-include="sections/hero.html"></div>
+
+        <!-- 3. Services Section -->
+        <div data-include="sections/services.html"></div>
+
+        <!-- 4. How It Works / Process Section -->
+        <div data-include="sections/process.html"></div>
+
+        <!-- 5. Why Us / About Section -->
+        <div data-include="sections/about.html"></div>
+
+        <!-- 6. FAQ Section -->
+        <div data-include="sections/faq.html"></div>
+
+        <!-- 7. Pre-Footer Callout Section -->
+        <div data-include="sections/cta.html"></div>
+
+        <!-- 8. Contact & Map Section -->
+        <div data-include="sections/contact.html"></div>
+    </main>
+
+    <!-- 9. Footer Section -->
+    <div data-include="sections/footer.html"></div>
+
+    <!-- Floating WhatsApp Button (Pulsing) -->
+    <a data-wa="Hello, I would like to chat with S.Sofiyullah Travel & Tours." href="https://wa.me/2348037710765" target="_blank" rel="noopener" class="wa-fab fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-dark text-white flex items-center justify-center text-2xl shadow-2xl hover:scale-105 transition-transform" aria-label="Chat with us directly on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-green-400"></i>
+    </a>
+
+    <!-- External JavaScript Application (Loads Modular Sections & Features) -->
+    <script src="js/main.js"></script>
+</body>
+</html>
